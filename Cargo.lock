@@ -547,7 +547,7 @@ dependencies = [
 
 [[package]]
 name = "test-casing"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "doc-comment",
  "rand",
@@ -562,7 +562,7 @@ dependencies = [
 
 [[package]]
 name = "test-casing-macro"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "assert_matches",
  "proc-macro2",
