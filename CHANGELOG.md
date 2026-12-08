@@ -5,6 +5,11 @@ The project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html)
 
 ## [Unreleased]
 
+### Fixed
+
+- Fix "trailing semicolon in macro used in expression position" error if the library is built
+  without the `tracing` feature.
+
 ### Changed
 
 - Bump minimum supported Rust version to 1.88.
