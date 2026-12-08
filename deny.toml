@@ -19,6 +19,10 @@ confidence-threshold = 0.8
 [bans]
 multiple-versions = "deny"
 wildcards = "deny"
+skip-tree = [
+  # proc-macro dependency
+  { name = "syn", version = "^2" },
+]
 
 [sources]
 unknown-registry = "deny"
