@@ -40,6 +40,7 @@ impl DecorateAttrs {
             vis,
             sig,
             block,
+            ..
         } = function;
 
         if let Some(asyncness) = &sig.asyncness {
