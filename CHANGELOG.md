@@ -5,6 +5,8 @@ The project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html)
 
 ## [Unreleased]
 
+## 0.3.0 - 2026-12-08
+
 ### Fixed
 
 - Fix "trailing semicolon in macro used in expression position" error if the library is built
