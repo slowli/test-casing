@@ -69,7 +69,7 @@ fn initializing_fn_wrapper() {
 
     #[cfg(feature = "nightly")]
     {
-        assert!(wrapper.fn_attrs.is_empty());
+        assert_eq!(wrapper.fn_attrs, [] as [Attribute; 0]);
         let nightly_data = wrapper.nightly;
         assert_matches!(nightly_data.should_panic.unwrap(), AttrValue::Str(_));
         assert!(nightly_data.ignore.is_none());
