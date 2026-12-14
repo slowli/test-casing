@@ -365,9 +365,9 @@ checksum = "985ede7b27e96936c369ba18787c9178af0ef38d130792fc88e936242a7071c4"
 
 [[package]]
 name = "rand"
-version = "0.10.4"
+version = "0.10.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11"
+checksum = "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7"
 dependencies = [
  "chacha20",
  "getrandom",
@@ -708,9 +708,9 @@ dependencies = [
 
 [[package]]
 name = "tracing-capture"
-version = "0.2.0-beta.1"
+version = "0.2.0-beta.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7b95d46bb1b670e251d22e3c653fdaafd935a2526d8f406a420236f6466a7cc4"
+checksum = "8b4498fde5a208ba01e3d66048d2e8b0dfb272e9f81bf5a19ccd6aad64e0f187"
 dependencies = [
  "id-arena",
  "predicates",
@@ -760,9 +760,9 @@ dependencies = [
 
 [[package]]
 name = "tracing-tunnel"
-version = "0.2.0-beta.1"
+version = "0.2.0-beta.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b991c4870b240b579f7d1cd61678be679152d84d8295b1aefebb6a094296e735"
+checksum = "a5ee2072cac279c9928f0054263125e546ee9cacc5f8e1b684bb9b771f69d6da"
 dependencies = [
  "serde",
  "tracing-core",
@@ -770,9 +770,9 @@ dependencies = [
 
 [[package]]
 name = "trybuild"
-version = "1.0.126"
+version = "1.0.127"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d932f611d53bd71afb08d2776f4cc9cac7903aabe5263a3dded47198f6a84194"
+checksum = "4cffd62fb9c4de6cf29d1245b175a02a0e758731e63dec0eaaf25c5ad78fe259"
 dependencies = [
  "glob",
  "serde",
